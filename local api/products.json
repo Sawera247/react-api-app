@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1767219778408,
+    "name": "majestic pure shampoo and conditioner",
+    "price": 4900,
+    "description": "apple cider vinegar shampoo and virgin coconut avocado. for all type & sulfate free",
+    "img": "https://womenconcepts.com/wp-content/uploads/2020/05/MAJESTIC-PURE-Shampoo-and-Conditioner-Set.jpg"
+  },
+  {
+    "id": 1767219961528,
+    "name": "Headphones",
+    "price": 2000,
+    "description": "Quiet Comfort Wireless Headphones – Smart Headphones",
+    "img": "https://assets.bose.com/content/dam/cloudassets/Bose_DAM/Web/consumer_electronics/global/products/headphones/qc-headphonearn/product_silo_image/AEM_qc-headphonearn_PDP_GALLERY_BLACK-1.png/jcr:content/renditions/cq5dam.web.1280.1280.png"
+  },
+  {
+    "id": 1767220048065,
+    "name": "sneakers",
+    "price": 3000,
+    "description": "Best Cushioned Running Shoes 2019 | Most Comfortable Sneakers",
+    "img": "https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1560378602-brooks-glycerin-17-1545333078.jpg?crop=0.833xw:0.702xh;0.138xw,0.175xh"
+  },
+  {
+    "id": 1767220124092,
+    "name": "table",
+    "price": 4900,
+    "description": "wooden Kitchen & Dining Table",
+    "img": "https://images.squarespace-cdn.com/content/v1/568d76fdd8af10935f77d65e/1455943909431-QUWUEN6L8VA7QNR09V3P/Sapele+D.P.+Table.jpg"
+  },
+  {
+    "id": 1767220228567,
+    "name": "rings",
+    "price": 900,
+    "description": "pretty?",
+    "img": "https://jewelrydesignhouse.com/cdn/shop/files/Mermaid_Fine_Jewelry_Collection.jpg?crop=center&height=2400&v=1692373821&width=2000"
+  },
+  {
+    "id": 1767220301999,
+    "name": "laptop",
+    "price": 34000,
+    "description": "Acer Aspire 7 - i5-1240P · rtx 3050 · 15.6”, Full HD (1920 x 1080), IPS · 512GB SSD · 8GB DDR4",
+    "img": "https://laptopmedia.com/wp-content/uploads/2023/03/acer-aspire-7-a715-51g-A715-76-finger-print-backlit-on-wallpaper-logo-charcoal-black-01.tif-custom-e1680272042840.jpg"
+  }
+]
